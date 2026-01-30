@@ -1,0 +1,21 @@
+[submodule "CtimerServo"]
+	path = CtimerServo
+	url = ./.\\CtimerServo
+[submodule "deltaTimer_lib"]
+	path = deltaTimer_lib
+	url = ./.\\deltaTimer_lib
+[submodule "gpio_lib"]
+	path = gpio_lib
+	url = ./.\\gpio_lib
+[submodule "I2C_FreeRTOS"]
+	path = I2C_FreeRTOS
+	url = ./.\\I2C_FreeRTOS
+[submodule "pid_lib"]
+	path = pid_lib
+	url = ./.\\pid_lib
+[submodule "uart_lib"]
+	path = uart_lib
+	url = ./.\\uart_lib
+[submodule "VL53L1X_MCXA"]
+	path = VL53L1X_MCXA
+	url = ./.\\VL53L1X_MCXA

@@ -1,0 +1,43 @@
+Phase 1: The Foundation (PID)
+Goal: The car follows the line accurately at a constant, moderate speed.
+
+When to tune P (Proportional):
+
+Symptom: The car is lazy and doesn't turn enough for corners (Understeer). -> Increase P.
+
+Symptom: The car shakes or oscillates rapidly on straights. -> Decrease P.
+
+When to tune D (Derivative):
+
+Symptom: The car "overshoots" the line. It turns, crosses the line, turns back, crosses again (Wobble). -> Increase D.
+
+Symptom: The steering feels jittery or noisy. -> Decrease D.
+
+When to tune I (Integral):
+
+Symptom: The car drives consistently next to the line (e.g., always 20cm to the right) on long curves or straights and never quite centers itself. -> Increase I (but generally, keep I very low or zero for high-speed racing).
+
+Phase 2: The Character (Gamma)
+Goal: The car drives naturally—smooth on straights, aggressive in corners, and fast on exits.
+
+When to tune Steering Gamma:
+
+Symptom: You have a perfect PID for corners, but the car is nervous/shaky on straights.
+
+Fix: Increase Steering Gamma (e.g., 1.5 - 2.0). This makes the center stick numb (stable) while keeping the PID aggressive for turns.
+
+Symptom: The car feels "dead" in the center and reacts too late to small direction changes.
+
+Fix: Decrease Steering Gamma (closer to 1.0).
+
+When to tune Speed Gamma:
+
+Symptom: The car hesitates coming out of corners. It waits until it is perfectly straight before speeding up.
+
+Fix: Increase Speed Gamma (e.g., 2.0 - 2.5). This gives you the "Slingshot" exit.
+
+Symptom: The car accelerates too early and runs wide (off-track) on corner exit.
+
+Fix: Decrease Speed Gamma (e.g., 1.0 - 1.5).
+
+Do not touch Gamma until your car can complete a lap without crashing using just P and D. Gamma is a multiplier; if your base P/D numbers are wrong, Gamma just multiplies the error.

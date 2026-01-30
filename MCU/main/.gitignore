@@ -1,0 +1,21 @@
+# Ignore build artifacts
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.axf
+*.map
+*.bin
+*.hex
+*.out
+
+# Ignore IDE-specific user files
+.settings/
+.vscode/
+*.launch
+*.log
+
+# Backup and temporary files
+*.bak
+*.swp

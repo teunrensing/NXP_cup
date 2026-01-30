@@ -1,0 +1,1 @@
+{"mode": "0", "steeringgamma": "1.5", "speedgamma": "0.8", "min_speed": "1550", "max_speed": "1555", "P": "3", "I": "0", "D": "1", "vision_y_max": "360.0", "vision_y_min": "40.0", "alpha_brake": "0.9", "alpha_throttle": "0.4", "corner_threshold": "120", "corner_boost": "1.5", "brake_weight": "1.0"}
